@@ -1,0 +1,2 @@
+# CI and the phase 2 containers are Linux; keep one line ending everywhere.
+* text=auto eol=lf

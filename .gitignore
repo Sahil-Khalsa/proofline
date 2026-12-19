@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+dist/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+
+# Private planning document, kept out of the public repo
+Proofline (portfolio edition) project brief.md
+
+# Claude Code files stay on this machine only
+CLAUDE.md
+.claude/
